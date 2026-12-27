@@ -11,7 +11,7 @@ const platformLinks = [
 ]
 
 const socialLinks = [
-  { href: "https://github.com/SaeedX302", name: "GitHub", icon: "/icons/github.png" },
+  { href: "https://github.com/saeed-io", name: "GitHub", icon: "/icons/github.png" },
   { href: "https://x.com/saeedx300", name: "Twitter", icon: "/icons/twitterx.png" },
   { href: "https://www.instagram.com/saeedxdie", name: "Instagram", icon: "/icons/instagram-new--v1.png" },
   { href: "https://t.me/saeedxdie", name: "Telegram", icon: "/icons/telegram-app.png" },
